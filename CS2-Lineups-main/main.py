@@ -60,8 +60,24 @@ def mirage_smokes_tt():
     return render_template("d mirage smokes tt.html")
 
 @app.route("/mirage smokes tt ct")
-def mirage_smokes_ct_bench():
+def mirage_smokes_tt_ct():
     return render_template("e mirage smokes tt ct.html")
+
+@app.route("/mirage smokes tt jungle")
+def mirage_smokes_tt_jungle():
+    return render_template("e mirage smokes tt jungle.html")
+
+@app.route("/mirage smokes tt stairs")
+def mirage_smokes_tt_stairs():
+    return render_template("e mirage smokes tt stairs.html")
+
+@app.route("/mirage smokes tt window")
+def mirage_smokes_tt_window():
+    return render_template("e mirage smokes tt window.html")
+
+@app.route("/mirage smokes tt connector")
+def mirage_smokes_tt_connector():
+    return render_template("e mirage smokes tt connector.html")
 
 @app.route("/molotovs")
 def molotovs():
